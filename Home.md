@@ -6,7 +6,7 @@
 - Architecture et Stack technique
 
 ### Guide de démarrage
-- Démarrer le projet
+- [Démarrage rapide](https://github.com/thibault0712/DEFIUT/wiki/D%C3%A9marrage-rapide)
 
 ### Guide de contribution
 - Conventions de code
