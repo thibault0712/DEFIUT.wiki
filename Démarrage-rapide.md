@@ -1,5 +1,3 @@
-# Démarrage rapide
-
 ### Prérequis
 - Node.js
 - npm ou yarn
