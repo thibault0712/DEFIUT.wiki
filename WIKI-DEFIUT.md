@@ -1,4 +1,4 @@
-# WIKI DEFIUT
+## Sommaire
 
 ### Présentation & Conception
 - [Cahier des charges](https://github.com/thibault0712/DEFIUT/blob/main/Cahier_charges_DEFIUT.pdf)
