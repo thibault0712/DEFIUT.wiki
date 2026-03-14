@@ -13,7 +13,7 @@
 - Processus de Merge Request
 
 ### Infrastructure & Déploiement
-- Déploiement Docker
+- [Déploiement Docker](https://github.com/thibault0712/DEFIUT/wiki/D%C3%A9ploiement-Docker)
 - Déploiement Firebase
 
 ### Ressources complémentaires
