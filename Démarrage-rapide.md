@@ -1,8 +1,10 @@
-### Prérequis
-- Node.js
-- npm ou yarn
+## Prérequis
+### Installation de NodeJS
+```bash
+curl -fsSL https://deb.nodesource.com/setup_24.x | sudo -E bash - && sudo apt-get install -y nodejs
+```
 
-### Installation et lancement
+## Installation et lancement
 
 ```bash
 # Cloner le repository
