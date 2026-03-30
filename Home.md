@@ -9,7 +9,7 @@
 - [Démarrage rapide](https://github.com/thibault0712/DEFIUT/wiki/D%C3%A9marrage-rapide)
 
 ### Guide de contribution
-- Conventions de code
+- [Conventions de code](https://github.com/thibault0712/DEFIUT/wiki/Convention-de-code)
 - [Processus de Merge Request](https://github.com/thibault0712/DEFIUT/wiki/Processus-de-merge-request)
 
 ### Infrastructure & Déploiement
