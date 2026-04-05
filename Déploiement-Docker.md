@@ -52,8 +52,9 @@ docker compose up -d
 docker logs -f DEFIUT
 ```
 
-### Redémarrer le serveur
+### Mettre à jour le site
 ```bash
+docker compose pull
 docker compose down
 docker compose up -d
 ```
