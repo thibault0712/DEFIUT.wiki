@@ -12,7 +12,7 @@
 - [Conventions de code](https://github.com/thibault0712/DEFIUT/wiki/Convention-de-code)
 - [Processus de Merge Request](https://github.com/thibault0712/DEFIUT/wiki/Processus-de-merge-request)
 
-### Infrastructure & Déploiement
+### Déploiement
 - [Déploiement Docker](https://github.com/thibault0712/DEFIUT/wiki/D%C3%A9ploiement-Docker)
 - [Déploiement Firebase](https://github.com/thibault0712/DEFIUT/wiki/D%C3%A9ploiement-Firebase)
 
