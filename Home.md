@@ -14,7 +14,7 @@
 
 ### Infrastructure & Déploiement
 - [Déploiement Docker](https://github.com/thibault0712/DEFIUT/wiki/D%C3%A9ploiement-Docker)
-- Déploiement Firebase
+- [Déploiement Firebase](https://github.com/thibault0712/DEFIUT/wiki/D%C3%A9ploiement-Firebase)
 
 ### Ressources complémentaires
 - [FAQ / Troubleshooting](https://github.com/thibault0712/DEFIUT/wiki/FAQ---Troubleshooting)
