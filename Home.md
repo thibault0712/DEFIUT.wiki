@@ -16,5 +16,8 @@
 - [Déploiement Docker](https://github.com/thibault0712/DEFIUT/wiki/D%C3%A9ploiement-Docker)
 - [Déploiement Firebase](https://github.com/thibault0712/DEFIUT/wiki/D%C3%A9ploiement-Firebase)
 
+### Entretien du site
+- Ajouter un défis
+
 ### Ressources complémentaires
 - [FAQ / Troubleshooting](https://github.com/thibault0712/DEFIUT/wiki/FAQ---Troubleshooting)
